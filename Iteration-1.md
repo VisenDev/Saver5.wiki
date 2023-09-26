@@ -32,7 +32,7 @@ The purpose of this project is to create an application to easily and reliable p
 - Being able to detect when the text encoding of a text file is incorrect or mixed and still upload the file correctly. This is a key use case of this application because the differences between windows and unix newlines have caused major issues for the previous iterations of the `Saver` Program
 # Architecture: 
  - The current plan is to use Golang as our development language for several reasons
- - - Cross Platform
+   - Cross Platform
  - - Easy Cross Compilation
  - - Built in package manager and build system (eg, eliminate the dependencies on complex makefiles and/or cmake)
  - - Simple statically typed syntax

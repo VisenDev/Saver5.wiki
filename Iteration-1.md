@@ -33,7 +33,7 @@ The purpose of this project is to create an application to easily and reliable p
 # Architecture: 
  - The current plan is to use Golang as our development language for several reasons
    - Cross Platform
- - - Easy Cross Compilation
- - - Built in package manager and build system (eg, eliminate the dependencies on complex makefiles and/or cmake)
- - - Simple statically typed syntax
+   - Easy Cross Compilation
+   - Built in package manager and build system (eg, eliminate the dependencies on complex makefiles and/or cmake)
+   - Simple statically typed syntax
  - As for libraries, we intend to use the `fyne` UI library for our graphical user interface, and `go-serial` for our serial port backend

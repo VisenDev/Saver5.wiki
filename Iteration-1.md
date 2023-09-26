@@ -29,8 +29,7 @@ The purpose of this project is to create an application to easily and reliable p
 
 # UI Sketch
 ![](https://github.com/VisenDev/Saver4/blob/main/docs/ui.png)
-[UISketch.pdf]
-(https://github.com/VisenDev/Saver4/files/12732039/UISketch.pdf)
+[UISketch.pdf](https://github.com/VisenDev/Saver4/files/12732039/UISketch.pdf)
 # Key use-cases 
 
 - Being able to detect when the text encoding of a text file is incorrect or mixed and still upload the file correctly. This is a key use case of this application because the differences between windows and unix newlines have caused major issues for the previous iterations of the `Saver` Program

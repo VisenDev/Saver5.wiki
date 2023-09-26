@@ -24,8 +24,9 @@ The purpose of this project is to create an application to easily and reliable p
 * The application should provide an interface for uploading code to the CNC via an rs232 serial port
 * The application should be operational on a usb enabled windows touchscreen tablet, as that will likely be the target machine
 # UML Use Case Diagram 
-![](https://github.com/VisenDev/Saver4/files/12732035/Use_Case_Diagram.drawio.pdf)
+
 [Use_Case_Diagram.drawio.pdf](https://github.com/VisenDev/Saver4/files/12732035/Use_Case_Diagram.drawio.pdf)
+
 # UI Sketch
 [UISketch.pdf](https://github.com/VisenDev/Saver4/files/12732039/UISketch.pdf)
 # Key use-cases 

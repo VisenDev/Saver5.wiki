@@ -24,12 +24,13 @@ The purpose of this project is to create an application to easily and reliable p
 * The application should provide an interface for uploading code to the CNC via an rs232 serial port
 * The application should be operational on a usb enabled windows touchscreen tablet, as that will likely be the target machine
 # UML Use Case Diagram 
-![](https://github.com/VisenDev/Saver4/blob/main/docs/use-case.png)
+![Use_Case_Diagram drawio-1](https://github.com/VisenDev/Saver4/assets/145035441/4135c539-f066-4f8d-bdfd-2e58b00f4d96=250x250)
 [Use_Case_Diagram.drawio.pdf](https://github.com/VisenDev/Saver4/files/12732035/Use_Case_Diagram.drawio.pdf)
 
 # UI Sketch
-![](https://github.com/VisenDev/Saver4/blob/main/docs/ui.png)
-[UISketch.pdf](https://github.com/VisenDev/Saver4/files/12732039/UISketch.pdf)
+![UISketch-1](https://github.com/VisenDev/Saver4/assets/145035441/1b5a1781-ab9a-42c1-b137-7ad87b08e688=250x250)
+[UISketch.pdf]
+(https://github.com/VisenDev/Saver4/files/12732039/UISketch.pdf)
 # Key use-cases 
 
 - Being able to detect when the text encoding of a text file is incorrect or mixed and still upload the file correctly. This is a key use case of this application because the differences between windows and unix newlines have caused major issues for the previous iterations of the `Saver` Program

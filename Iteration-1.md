@@ -8,7 +8,7 @@ Welcome to the Saver4 wiki!
 - Elizabeth Salyards
 - Connor Bumann  
 # Vision Statement
-The purpose of this project is to create an application to easily and reliable perform Gcode I/O on Citizen Cincom CNC machines
+The purpose of this project is to create an application to easily and reliably perform Gcode I/O on Citizen Cincom CNC machines. This is a very critical process in a CNC machine shop and all previously tried solutions for our client have suffered reliability issues. We want to create something to do this job in a simple and maintainable way.
 # Feature List
 * The application should be as cross platform as possible, most importantly it must work on both Macos and Windows
 * The user interface should be very simple and intuitive

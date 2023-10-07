@@ -67,7 +67,8 @@ tbd
  - Version Control: `git`
 
 ## Picture of Tech Stack
-![tech_stack](https://github.com/VisenDev/Saver4/assets/48253336/a9b04d73-eee2-455e-a713-8452d935a157)
+![tech-stack](https://github.com/VisenDev/Saver4/assets/48253336/b7511190-b084-4fc3-a4ff-f176031995ff)
+
 
 ## Architectural design patterns
 - 

@@ -65,14 +65,20 @@ tbd
 ## Tech Stack
  - Frontend: The frontend will be written in `go` and use `fyne-io/fyne` for UI
  - Backend: The backend will be written in `go` and use the serial port library `go-serial` for GCODE IO
- - Utility Libraries: Native File Dialog (`go`): `sqweek/dialog`, Filepath Expander (`go`): `mitchellh/go-homedir`
- - The application will also use windows shared folders to sync the database (the simplest solution is the best)
+ - Database: The application will also use windows shared folders to sync the list of GCODE files (the simplest solution is the best)
+ - Operating System: The Application will be cross platform
+ - Version Control: `git`
 
-##Picture of Tech Stack
+## Picture of Tech Stack
 
-##Architectural design patterns
+## Architectural design patterns
+- 
 
-##Proposed frameworks and Libraries 
+## Proposed Frameworks and Libraries 
+- Go GUI `fyne-io/fyne`
+- Go serial port communication `bugst/go-serial`
+- Go Native File Dialog `sqweek/dialog`
+- Go Filepath Expander `mitchellh/go-homedir`
 
 # UML Class diagrams:
 

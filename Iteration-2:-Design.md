@@ -33,7 +33,6 @@ The purpose of this project is to create an application to easily and reliably p
 [Use_Case_Diagram.drawio.pdf](https://github.com/VisenDev/Saver4/files/12732035/Use_Case_Diagram.drawio.pdf)
 
 # Key use-cases:
-> **Iteration 1 version is present improve as needed for iteration 2**
 - Being able to detect when the text encoding of a text file is incorrect or mixed and still upload the file correctly. This is a key use case of this application because the differences between windows and unix newlines have caused major issues for the previous iterations of the `Saver` Program
 - Providing an updated interface for GCODE IO with a modern UI that runs on a modern computer. The previous version of this program was last edited in 2004, only runs on windows XP, and has no GUI.
 - Providing an easy way to manage GCODE program state. Previously, there would be several copies of every GCODE program. The latest version running on the CNC machine, the version on the Windows XP laptop used to upload and download programs, the version on the usb drive used to transfer programs between office computers and the laptop, and the original version that was written on the project computer. One of the main core uses of this new program interface will be allowing that complexity to be simplified. This new program will allow us to use a standard Windows shared folder to keep files synced between any computers that GCODE on them. Then when downloading from the CNC machine, the `Saver4` program will provide an interface to determine whether to replace any previous version of the GCODE stored in the shared folder, or whether to copy/backup files. 
@@ -44,13 +43,12 @@ The purpose of this project is to create an application to easily and reliably p
 tbd
 
 # Architecture:
-> **Iteration 1 version is present improve as needed for iteration 2**
- - The current plan is to use Golang as our development language for several reasons
-   - Cross Platform
-   - Easy Cross Compilation
-   - Built in package manager and build system (eg, eliminate the dependencies on complex makefiles and/or cmake)
-   - Simple statically typed syntax
- - As for libraries, we intend to use the `fyne` UI library for our graphical user interface, and `go-serial` for our serial port backend
+## Tech Stack
+ - Frontend: The frontend will be written in `go` and use `fyne-io/fyne` for UI
+ - Backend: The backend will be written in `go` and use the serial port library `go-serial` for GCODE IO
+ - Utility Libraries: Native File Dialog (`go`): `sqweek/dialog`, Filepath Expander (`go`): `mitchellh/go-homedir`
+
+##
 
 # UML Class diagrams:
 

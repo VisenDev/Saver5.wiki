@@ -26,9 +26,6 @@ The purpose of this project is to create an application to easily and reliably p
 * The application should be operational on a usb enabled windows touchscreen tablet, as that will likely be the target machine
 
 # UML Use Case Diagram:
-> **Iteration 1 version is present improve as needed for iteration 2**
-
-![](https://github.com/VisenDev/Saver4/blob/main/docs/use-case.png)
 
 # Key use-cases:
 - You have a GCODE program you wrote on a MACOS machine in the office, you need it to be uploaded to a CNC machine in the shop, this program will accomplish that goal via these steps
@@ -70,6 +67,7 @@ tbd
  - Version Control: `git`
 
 ## Picture of Tech Stack
+![tech_stack](https://github.com/VisenDev/Saver4/assets/48253336/a9b04d73-eee2-455e-a713-8452d935a157)
 
 ## Architectural design patterns
 - 
@@ -82,7 +80,6 @@ tbd
 
 # UML Class diagrams:
 
-tbd
 
 # Initial Code:
 

@@ -71,7 +71,7 @@ tbd
 
 
 ## Architectural design patterns
-- 
+- The current plan is for our code to approximate a Model-View-Controller architectural design pattern. The user interface will display data from the model, then on user input that will send new data to the controller which can decide how to procede. 
 
 ## Proposed Frameworks and Libraries 
 - Go GUI `fyne-io/fyne`
@@ -80,7 +80,7 @@ tbd
 - Go Filepath Expander `mitchellh/go-homedir`
 
 # UML Class diagrams:
-
+Class diagrams for our project won't exactly be typical since Go is not an Object Oriented Language, so we don't really have classes. However we do have structs and methods that will operate on those structs. So that is what we will put here.
 
 # Initial Code:
 

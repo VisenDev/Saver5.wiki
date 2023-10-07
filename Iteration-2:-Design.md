@@ -61,7 +61,7 @@ tbd
 # Architecture:
 ## Tech Stack
  - Frontend: The frontend will be written in `go` and use `fyne-io/fyne` for UI
- - Backend: The backend will be written in `go` and use the serial port library `go-serial` for GCODE IO
+ - Backend: The backend will be written in `go` and use the serial port library `go-serial` for GCODE IO. We will also need Serial Device Drivers
  - Database: The application will also use windows shared folders to sync the list of GCODE files (the simplest solution is the best)
  - Operating System: The Application will be cross platform
  - Version Control: `git`

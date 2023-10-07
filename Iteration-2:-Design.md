@@ -84,8 +84,8 @@ Class diagrams for our project won't exactly be typical since Go is not an Objec
 
 # Initial Code:
 
-tbd
+Our initial code is aimed at creating a Minimum Viable Prototype. One of the most complex parts of this project is to figure out how to get the operating system to recognize a usb-to-rs232 cable as a serial port. This depends on the exact version of the OS, the specific cable we are using, etc... So our initial code is focused on providing an interface that will let us test communication between computer and machine in a cross platform way. This will allow us to learn which serial drivers we will need to install, what configuration issues we will have, etc...
 
 # Project Timeline:
 
-tbd
+**PROJECT TIMELINE SCREENSHOT HERE**

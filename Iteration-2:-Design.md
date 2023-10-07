@@ -11,7 +11,6 @@ Welcome to the Saver4 wiki!
 The purpose of this project is to create an application to easily and reliably perform Gcode I/O on Citizen Cincom CNC machines. This is a very critical process in a CNC machine shop and all previously tried solutions for our client have suffered reliability issues. We want to create something to do this job in a simple and maintainable way.
 
 # Feature List:
-> **Iteration 1 version is present improve as needed for iteration 2**
 * The application should be as cross platform as possible, most importantly it must work on both Macos and Windows
 * The user interface should be very simple and intuitive
 * The application should not have any external dependencies, installation should be plug and play. 
@@ -30,13 +29,33 @@ The purpose of this project is to create an application to easily and reliably p
 > **Iteration 1 version is present improve as needed for iteration 2**
 
 ![](https://github.com/VisenDev/Saver4/blob/main/docs/use-case.png)
-[Use_Case_Diagram.drawio.pdf](https://github.com/VisenDev/Saver4/files/12732035/Use_Case_Diagram.drawio.pdf)
 
 # Key use-cases:
-- Being able to detect when the text encoding of a text file is incorrect or mixed and still upload the file correctly. This is a key use case of this application because the differences between windows and unix newlines have caused major issues for the previous iterations of the `Saver` Program
-- Providing an updated interface for GCODE IO with a modern UI that runs on a modern computer. The previous version of this program was last edited in 2004, only runs on windows XP, and has no GUI.
-- Providing an easy way to manage GCODE program state. Previously, there would be several copies of every GCODE program. The latest version running on the CNC machine, the version on the Windows XP laptop used to upload and download programs, the version on the usb drive used to transfer programs between office computers and the laptop, and the original version that was written on the project computer. One of the main core uses of this new program interface will be allowing that complexity to be simplified. This new program will allow us to use a standard Windows shared folder to keep files synced between any computers that GCODE on them. Then when downloading from the CNC machine, the `Saver4` program will provide an interface to determine whether to replace any previous version of the GCODE stored in the shared folder, or whether to copy/backup files. 
-- Reducing reliance on old outdated hardware and on third party paid solutions
+- You have a GCODE program you wrote on a MACOS machine in the office, you need it to be uploaded to a CNC machine in the shop, this program will accomplish that goal via these steps
+  - Put the program in the shared gcode folder (this will be a shared folder between all computers that write GCODE)
+  - Get a laptop or tablet connected to the shared folder
+  - Boot up the application
+  - Plug the `usb-to-rs232` cable into the device and connect it to the machine
+  - The port and settings should be automatically configured correctly by default
+  - Open a file picker to select the correct file and hit `Upload`
+  - GCODE upload should be performed successfully
+- You modified a GCODE program while running it on the machine. Now you want to save the program on the machine to the shared GCODE folder
+  - Get a laptop or tablet connected to the shared folder
+  - Boot up the application
+  - Plug the `usb-to-rs232` cable into the device and connect it to the machine
+  - The port and settings should be automatically configured correctly by default
+  - On the CNC machine, click the `output` button
+  - The application should recogize GCODE being output and save the contents
+  - The user should be able to choose to save the download GCODE to a specific file
+- You have a GCODE program running on one machine, now you need to copy it to another CNC machine
+  - Perform the steps as shown above for downloading GCODE, then perform the steps for uploading
+- You wrote a program on a MACOS computer that uses `unix` text encoding, now you need to upload it to the machines which recognize `msdos` text encoding
+  - The application should detect this and automatically convert text to the correct format
+- You wrote a program on a MACOS computer that uses `unix` text encoding, however you copied and pasted from a document containing `msdos` text encoding, so now you have a file with a mixed and garbled text encoding. 
+   - The application should automatically detect this and fix it
+- You wrote a program that contains some invalid GCODE characters, such as lowercase letters
+   - The application should automatically warn you before you upload that file that there are errors
+
 
 # Sequence Diagrams:
 
@@ -47,8 +66,13 @@ tbd
  - Frontend: The frontend will be written in `go` and use `fyne-io/fyne` for UI
  - Backend: The backend will be written in `go` and use the serial port library `go-serial` for GCODE IO
  - Utility Libraries: Native File Dialog (`go`): `sqweek/dialog`, Filepath Expander (`go`): `mitchellh/go-homedir`
+ - The application will also use windows shared folders to sync the database (the simplest solution is the best)
 
-##
+##Picture of Tech Stack
+
+##Architectural design patterns
+
+##Proposed frameworks and Libraries 
 
 # UML Class diagrams:
 

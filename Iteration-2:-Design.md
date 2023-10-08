@@ -89,6 +89,8 @@ tbd
 
 # UML Class diagrams:
 Class diagrams for our project won't exactly be typical since Go is not an Object Oriented Language, so we don't really have classes. However we do have structs and methods that will operate on those structs. So that is what we will put here.
+![Class Diagram drawio](https://github.com/VisenDev/Saver4/assets/48253336/ab928456-39cb-48d6-a21e-040854ab1bd9)
+
 
 # Initial Code:
 

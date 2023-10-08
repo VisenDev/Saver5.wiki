@@ -29,6 +29,8 @@ The purpose of this project is to create an application to easily and reliably p
 * The application should either automatically install, or guide the user thru installing the necessary serial port drivers for the chosen platform
 
 # UML Use Case Diagram:
+![XML Use Case drawio](https://github.com/VisenDev/Saver4/assets/48253336/ba62a471-7642-4c35-9ac9-abc240eea8c5)
+
 
 # Key use-cases:
 - You have a GCODE program you wrote on a MACOS machine in the office, you need it to be uploaded to a CNC machine in the shop, this program will accomplish that goal via these steps

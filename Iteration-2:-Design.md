@@ -64,7 +64,13 @@ The purpose of this project is to create an application to easily and reliably p
 
 # Sequence Diagrams:
 
-tbd
+### Upload:
+![Upload Sequence Diagram](https://github.com/VisenDev/Saver4/assets/48253336/ad64043f-e1fa-41e3-906c-f1ecb7a7669a)
+
+
+### Download:
+![Download Sequence Diagram drawio](https://github.com/VisenDev/Saver4/assets/48253336/b9bc9630-fbb9-4430-95a8-39ef75767126)
+
 
 # Architecture:
 ## Tech Stack

@@ -24,6 +24,9 @@ The purpose of this project is to create an application to easily and reliably p
 * The application should provide an interface for downloading code from the CNC via an rs232 serial port
 * The application should provide an interface for uploading code to the CNC via an rs232 serial port
 * The application should be operational on a usb enabled windows touchscreen tablet, as that will likely be the target machine
+* The application should have functionality which explains different GCODE commands when looking at a GCODE file
+* The application should have some sort of basic text editing functionality
+* The application should either automatically install, or guide the user thru installing the necessary serial port drivers for the chosen platform
 
 # UML Use Case Diagram:
 
@@ -52,7 +55,10 @@ The purpose of this project is to create an application to easily and reliably p
    - The application should automatically detect this and fix it
 - You wrote a program that contains some invalid GCODE characters, such as lowercase letters
    - The application should automatically warn you before you upload that file that there are errors
-
+- You just acquired a new piece of hardware that you want to be able to perform GCODE IO with
+   - The application should guide you thru the process of installing serial drivers and troubleshooting
+- You just downloaded a GCODE program from a machine and you are not sure what a GCODE command does
+   - THe application should explain what a chosen GCODE command does
 
 # Sequence Diagrams:
 

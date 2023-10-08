@@ -94,4 +94,4 @@ Our initial code is aimed at creating a Minimum Viable Prototype. One of the mos
 
 # Project Timeline:
 
-**PROJECT TIMELINE SCREENSHOT HERE**
+<img width="1680" alt="Screenshot 2023-10-08 at 8 21 21 AM" src="https://github.com/VisenDev/Saver4/assets/48253336/285b6d13-20f8-458d-b5b6-dcdca8d5a200">

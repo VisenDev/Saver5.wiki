@@ -9,13 +9,17 @@
    * Connor Bumann
 
 ### Purpose of the system
-The purpose of the system we are creating in this project is to create an application  to easily and reliably perform Gcode I/O on Citizen Cincoms' CNC Machines<sup>1</sup>.
+The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our customer, Citizen Cincoms. 
 
 ### Scope of the system
 
 ### Objectives and success criteria of the project
 
 ### Definitions, acronyms, and abbreviations
+
+*G-code - a software programming language used to control a CNC machine.
+
+*CNC Machine - Computer Numerical Control Machine (More info in Glossary)
 
 ### References
 

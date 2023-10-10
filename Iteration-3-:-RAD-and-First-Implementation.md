@@ -1,5 +1,5 @@
 # Requirements Analysis Document (RAD)
-## I. Introduction
+## Introduction
 
 ### Purpose of the system
 
@@ -10,8 +10,8 @@
 ### Definitions, acronyms, and abbreviations
 ### References
 ### Overview
-## II. Current system
-## III.Proposed system
+## Current system
+## Proposed system
 ### Overview
 ### Functional requirements
 ### Non functional requirements
@@ -29,4 +29,4 @@
 * Object model:
 * Dynamic model:
 * User interface—navigational paths and screen mock-ups:
-## IV. Glossary
+## Glossary

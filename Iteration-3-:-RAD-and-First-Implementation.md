@@ -17,9 +17,9 @@ The purpose of the system we are creating in this project is make an application
 
 ### Definitions, acronyms, and abbreviations
 
-*G-code - a software programming language used to control a CNC machine.
+* G-code - a software programming language used to control a CNC machine.
 
-*CNC Machine - Computer Numerical Control Machine (More info in Glossary)
+* CNC Machine - Computer Numerical Control Machine (More info in Glossary)
 
 ### References
 

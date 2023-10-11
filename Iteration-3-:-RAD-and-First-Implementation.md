@@ -26,14 +26,18 @@ The purpose of the system we are creating in this project is make an application
 ### Overview
 
 ## Current system
+(Robert)
 
 ## Proposed system
+(Eduardo)
 
 ### Overview
 
 ### Functional requirements
+(Eduardo)
 
 ## Non functional requirements
+(Elizabeth)
 
 ### Usability
 
@@ -52,6 +56,7 @@ The purpose of the system we are creating in this project is make an application
 ### Legal
 
 ## System models
+(Elizabeth)
 
 ### Scenarios
 

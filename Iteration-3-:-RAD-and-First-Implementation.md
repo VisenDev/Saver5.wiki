@@ -10,11 +10,11 @@
 
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our customer, Citizen Cincoms. 
-(Look over this)
+**(Look over this)**
 
 ### Scope of the system
 The system's scope encompasses a cross-platform application for macOS and Windows with an intuitive interface, devoid of external dependencies for easy installation. It should configure serial ports, include CNC machine presets, and focus on code simplicity and maintainability. The application will manage text encodings, file selection, and GCODE versions, offering interfaces for RS232 serial port<sup>2</sup> communication. 
-(Look over this)
+**(Look over this)**
 
 ### Objectives and success criteria of the project
 

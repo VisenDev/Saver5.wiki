@@ -13,7 +13,7 @@ The purpose of the system we are creating in this project is make an application
 (Look over this)
 
 ### Scope of the system
-The system's scope encompasses a cross-platform application for MacOS and Windows with an intuitive interface, devoid of external dependencies for easy installation. It should configure serial ports, include CNC machine presets, and focus on code simplicity and maintainability. The application will manage text encodings, file selection, and GCODE versions, offering interfaces for RS232 serial port<sup>2</sup> communication. 
+The system's scope encompasses a cross-platform application for macOS and Windows with an intuitive interface, devoid of external dependencies for easy installation. It should configure serial ports, include CNC machine presets, and focus on code simplicity and maintainability. The application will manage text encodings, file selection, and GCODE versions, offering interfaces for RS232 serial port<sup>2</sup> communication. 
 (Look over this)
 
 ### Objectives and success criteria of the project
@@ -24,6 +24,10 @@ The system's scope encompasses a cross-platform application for MacOS and Window
 * G-code - a software programming language used to control a CNC machine.
 
 * CNC Machine - Computer Numerical Control Machine (More info in Glossary)
+
+* serial ports - a hardware connection for sending and receiving data between devices.
+
+* macOS - a operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
 
 ### References
 

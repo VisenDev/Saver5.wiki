@@ -10,10 +10,13 @@
 
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our customer, Citizen Cincoms. 
+(Look over this)
 
 ### Scope of the system
 
+
 ### Objectives and success criteria of the project
+
 
 ### Definitions, acronyms, and abbreviations
 
@@ -60,8 +63,9 @@ The purpose of the system we are creating in this project is make an application
 
 ### Scenarios
 
-### Use case model
-
+### Use case model 
+**(THIS IS THE SAME ONE FROM ITERATION 2 IMPROVE AS NEEDED)**
+![XML Use Case drawio](https://github.com/VisenDev/Saver4/assets/48253336/ba62a471-7642-4c35-9ac9-abc240eea8c5)
 ### Object model
 
 ### Dynamic model

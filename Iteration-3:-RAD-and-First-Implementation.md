@@ -21,13 +21,13 @@ The system's scope encompasses a cross-platform application for macOS and Window
 
 ### Definitions, acronyms, and abbreviations
 
-* G-code - a software programming language used to control a CNC machine.
+* Gcode - a software programming language used to control a CNC machine.
 
 * CNC Machine - Computer Numerical Control Machine (More info in Glossary)
 
-* serial ports - a hardware connection for sending and receiving data between devices.
+* Serial Ports - a hardware connection for sending and receiving data between devices.
 
-* MacOS - More formally known as OSX, MacOS is na operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
+* MacOS - More formally known as OSX, MacOS is an operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
 
 ### References
 

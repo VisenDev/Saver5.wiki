@@ -27,7 +27,7 @@ The system's scope encompasses a cross-platform application for macOS and Window
 
 * serial ports - a hardware connection for sending and receiving data between devices.
 
-* macOS - a operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
+* MacOS - More formally known as OSX, MacOS is na operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
 
 ### References
 

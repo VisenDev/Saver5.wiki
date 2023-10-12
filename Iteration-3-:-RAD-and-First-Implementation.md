@@ -34,7 +34,43 @@ The system's scope encompasses a cross-platform application for macOS and Window
 ### Overview
 
 ## Current system
-(Robert)
+The current system was written by Russell Burnett, the lead programmer of *American Campro Corporation* and last updated in 2003. It only runs on Window's XP, and the source code had been thought lost for years after a computer failure, only being rediscovered on an old hard drive very recently. 
+
+This system (Saver3) had functionality for program upload and download, and was written in Microsoft Visual Basic. It had functionality for managing serial communication between an RS-232 serial cable and several types of CNC machines. 
+
+The following machines were supported:
+
+**Citizen Cincom B12s**
+
+<img width="576" alt="Screenshot 2023-10-12 at 3 21 38 PM" src="https://github.com/VisenDev/Saver4/assets/48253336/24be06df-2a5f-438f-bbde-5ac58715858f">
+
+
+
+
+**Citizen Cincom B20s**
+
+<img width="574" alt="Screenshot 2023-10-12 at 3 22 34 PM" src="https://github.com/VisenDev/Saver4/assets/48253336/70793140-0fe2-4ff6-8504-98d081651798">
+
+
+
+
+**Hanwha ML20Hs**
+
+(not pictured)
+
+
+### The Saver3 Main Menu:
+
+<img width="635" alt="Screenshot 2023-10-12 at 3 14 46 PM" src="https://github.com/VisenDev/Saver4/assets/48253336/5020fa68-14b2-4ef9-8add-b40790d6b2be">
+
+### The Saver3 Upload Menu:
+
+<img width="632" alt="Screenshot 2023-10-12 at 3 17 41 PM" src="https://github.com/VisenDev/Saver4/assets/48253336/0cf6d971-6f4e-442e-828f-d659a2eccb61">
+
+### The Saver3 Download Menu: 
+
+<img width="635" alt="Screenshot 2023-10-12 at 3 17 27 PM" src="https://github.com/VisenDev/Saver4/assets/48253336/c23fde39-0188-4f69-a2de-54da72d6a55e">
+
 
 ## Proposed system
 (Eduardo)

@@ -21,7 +21,7 @@ The system's scope encompasses a cross-platform application for macOS and Window
 
 ### Definitions, acronyms, and abbreviations
 
-* Gcode - a software programming language used to control a CNC machine.
+* GCODE - A language structured as a list of procedural commands that is used to control a CNC machine.
 
 * CNC Machine - Computer Numerical Control Machine (More info in Glossary)
 

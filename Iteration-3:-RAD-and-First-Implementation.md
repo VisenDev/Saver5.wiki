@@ -111,6 +111,12 @@ The following machines were supported:
 ### Object model
 
 ### Dynamic model
+Upload:<br/>
+![Upload Sequence Diagram](https://github.com/VisenDev/Saver4/assets/48253336/ad64043f-e1fa-41e3-906c-f1ecb7a7669a)
+
+
+Download:<br/>
+![Download Sequence Diagram drawio](https://github.com/VisenDev/Saver4/assets/48253336/b9bc9630-fbb9-4430-95a8-39ef75767126)
 
 ### User interface (navigational paths and screen mock-ups)
 

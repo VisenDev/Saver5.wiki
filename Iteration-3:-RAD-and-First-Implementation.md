@@ -84,20 +84,27 @@ The following machines were supported:
 (Elizabeth)
 
 ### Usability
+The application is designed to be used by anyone operating a CNC machine. The interface is simple so little to no technical background is required.
 
 ### Reliability
+The application is designed to need little to no IT troubleshooting. There is a “Help” section in the interface for any user instructions. 
 
 ### Performance
+With GoLang, the speed of the application will be slower than using a language such as C++ or C. However, GoLang is compiled so it is faster than Python and will allow for less powerful machines to run the application.
 
 ### Supportability
+The application is designed to be plug and play with no outside resources accessed. Everything needed is downloaded.
 
 ### Implementation
+The finished application uses GoLang’s compiler to create a single executable file. The file is downloaded onto a computer and ran when needed. 
 
 ### Interface
 
 ### Packaging
+The application is distributed as a single executable file.
 
 ### Legal
+Everything the application uses is open sourced. 
 
 ## System models
 (Elizabeth)

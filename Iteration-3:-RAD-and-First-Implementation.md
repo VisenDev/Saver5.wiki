@@ -73,9 +73,12 @@ The following machines were supported:
 
 
 ## Proposed system
-(Eduardo)
 
 ### Overview
+This system allows users to seamlessly navigate and manage files across their PC and CNC machines. The user-friendly interface makes it accessible to individuals with varying technical backgrounds, ensuring smooth adoption.
+Users can effortlessly browse directories on their PC, selecting specific files to upload or download. Similarly, the system facilitates searching and transferring of G-code files on the CNC Machine. This bidirectional file transfer capability enhances flexibility.
+
+Key non-functional requirements have been meticulously considered. Usability is prioritized, backed by a simple interface and an integrated help menu for troubleshooting. Reliability is ensured by minimizing IT troubleshooting and offering cross-platform compatibility. Performance is optimized through the use of Go, a compiled language, promising efficiency even on less powerful hardware.
 
 ### Functional requirements
 Users should be able to access and search through the directories of the PC.

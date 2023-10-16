@@ -78,7 +78,13 @@ The following machines were supported:
 ### Overview
 
 ### Functional requirements
-(Eduardo)
+Users should be able to access and search through the directories of the PC.
+Users should be able to select specific files from the directory of the system (PC/CNC) to enact an action (upload/download)
+Users should be able to search through the g-code files stored in the CNC Machine
+Users should be able to select the option of downloading or uploading files from and to the CNC Machine.
+The system should be able to transfer files back and forth between the PC and the CNC Machine
+The system should be able to interact with a shared storage location (shared folder that multiple users can simultaneously access)
+
 
 ## Non functional requirements
 (Elizabeth)

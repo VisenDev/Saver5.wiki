@@ -84,27 +84,35 @@ The following machines were supported:
 (Elizabeth)
 
 ### Usability
-The application is designed to be used by anyone operating a CNC machine. The interface is simple so little to no technical background is required.
+The application is designed to be used by anyone operating a CNC machine. The interface is simple so little to no technical background is required. This will also help ease in the adoption of this program as opposed to older alternatives. 
+
+Additionally, to help with the usability of the application, we are implementing an integrated help menu which should help users debug common issues.
 
 ### Reliability
 The application is designed to need little to no IT troubleshooting. There is a “Help” section in the interface for any user instructions. 
 
+It also should be much more reliable than the previous program because it is cross platform and isn't entirely reliant on compatibility with a single computer. If one computer goes down, the program can just be booted up on another
+
 ### Performance
-With GoLang, the speed of the application will be slower than using a language such as C++ or C. However, GoLang is compiled so it is faster than Python and will allow for less powerful machines to run the application.
+For its simplicity, Go is a very fast language. So our application should be more than fast enough for its design purposes. It should also be able to run on cheaper hardware since not as much processing power is required.
+
+The reason the application should be fairly quick is that we are using a compiled language, rather than an interpreted one. Code is transformed into native machine code which will run much faster than any interpreted language. 
 
 ### Supportability
-The application is designed to be plug and play with no outside resources accessed. Everything needed is downloaded.
+The application is designed to be plug and play with no outside resources accessed. Everything needed is downloaded. Additionally, great care will be taken to make sure that the application's code base is maintainable, so future support by third party engineers is possible and cost efficient.
 
 ### Implementation
-The finished application uses GoLang’s compiler to create a single executable file. The file is downloaded onto a computer and ran when needed. 
+The finished application uses the Go’s compiler to create a single executable file. The file is downloaded onto a computer and ran when needed. 
+[TODO: improve this section. More about how we are planning on implementing these things] 
 
 ### Interface
+The interface to the application will be a graphical user interface created using the `fyne.io` Go gui library
 
 ### Packaging
 The application is distributed as a single executable file.
 
 ### Legal
-Everything the application uses is open sourced. 
+The codebase of the application is open source. Further collaboration with the Company will help us determine which exact license we should apply. 
 
 ## System models
 (Elizabeth)
@@ -159,8 +167,8 @@ Download:<br/>
 - Wiki page edits: 2
 
 ### Robert
-- Commits made to the repo: 5
+- Commits made to the repo: 6
 - Issues created: 4
-- Issues fixed: 2
+- Issues fixed: 3
 - Meetings skipped: 0
-- Wiki page edits: 8
+- Wiki page edits: 9

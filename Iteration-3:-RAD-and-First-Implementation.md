@@ -152,8 +152,8 @@ Download:<br/>
 - Wiki page edits: 2
 
 ### Robert
-- Commits made to the repo: 3
+- Commits made to the repo: 5
 - Issues created: 4
-- Issues fixed: 0
+- Issues fixed: 2
 - Meetings skipped: 0
-- Wiki page edits: 7
+- Wiki page edits: 8

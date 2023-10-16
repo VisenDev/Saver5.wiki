@@ -80,7 +80,7 @@ Users can effortlessly browse directories on their PC, selecting specific files 
 
 Key non-functional requirements have been meticulously considered. Usability is prioritized, backed by a simple interface and an integrated help menu for troubleshooting. Reliability is ensured by minimizing IT troubleshooting and offering cross-platform compatibility. Performance is optimized through the use of Go, a compiled language, promising efficiency even on less powerful hardware.
 
-### Functional requirements
+## Functional requirements
 Users should be able to access and search through the directories of the PC.
 Users should be able to select specific files from the directory of the system (PC/CNC) to enact an action (upload/download)
 Users should be able to search through the g-code files stored in the CNC Machine

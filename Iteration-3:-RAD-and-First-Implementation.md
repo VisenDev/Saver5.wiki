@@ -158,7 +158,7 @@ Download:<br/>
 - Commits made to the repo: 0
 - Issues created: 0
 - Issues fixed: 0
-- Meetings skipped: 0
+- Meetings skipped: 1
 - Wiki page edits: 2
 
 ### Elizabeth

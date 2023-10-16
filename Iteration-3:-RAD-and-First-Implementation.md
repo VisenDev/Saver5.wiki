@@ -174,9 +174,9 @@ Download:<br/>
 - Wiki page edits: 1
 
 ### Connor
-- Commits made to the repo: 0
+- Commits made to the repo: 1
 - Issues created: 0
-- Issues fixed: 0
+- Issues fixed: 1
 - Meetings skipped: 0
 - Wiki page edits: 2
 

@@ -127,7 +127,7 @@ Download:<br/>
 2. RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol.[[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)] Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins
 
 
-## Group Participation Logs - Week of Iteration 3
+## Group Contributions Log - Week of Iteration 3
 (Will be updated before submission)
 
 ### Eduardo 
@@ -149,11 +149,11 @@ Download:<br/>
 - Issues created: 0
 - Issues fixed: 0
 - Meetings skipped: 0
-- Wiki page edits: 4
+- Wiki page edits: 2
 
 ### Robert
-- Commits made to the repo: 4
-- Issues created: 5
-- Issues fixed: 2
+- Commits made to the repo: 3
+- Issues created: 4
+- Issues fixed: 0
 - Meetings skipped: 0
-- Wiki page edits: 4
+- Wiki page edits: 7

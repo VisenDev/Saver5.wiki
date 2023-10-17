@@ -127,6 +127,11 @@ The codebase of the application is open source. Further collaboration with the C
 (Elizabeth)
 
 ### Scenarios
+Upload to CNC:
+A user wants to upload a file to a CNC machine. The user logs into a computer and opens the Saver5 application. The user sets the serial port configurations. They select the upload tab on the GUI. They then access the shared drive and select the file they want and download it to the application. The application then sends the file to the serial port. The serial port uploads the GCODE to the CNC machine.
+Download to CNC:
+A user wants to download a file from a CNC machine. The user logs into a computer and opens the Saver5 application. The user sets the serial port configurations. They select the download tab on the GUI. The application downloads GCODE from the CNC machine. The user then uploads the file to the shared drive.
+
 
 ### Use case model 
 **(THIS IS THE USE CASE DIAGRAM FROM ITERATION 2 IMPROVE AS NEEDED)**
@@ -171,7 +176,7 @@ Download:<br/>
 - Issues created: 0
 - Issues fixed: 0
 - Meetings skipped: 0
-- Wiki page edits: 1
+- Wiki page edits: 2
 
 ### Connor
 - Commits made to the repo: 1

@@ -122,7 +122,7 @@ The reason the application should be fairly quick is that we are using a compile
 The application is designed to be plug and play with no outside resources accessed. Everything needed is downloaded. Additionally, great care will be taken to make sure that the application's code base is maintainable, so future support by third party engineers is possible and cost efficient.
 
 ### Implementation
-The finished application uses the Go’s compiler by packaging to create a single executable file. The file is downloaded onto a computer and runs when needed. And when ran uses the Fyne Library for its user interface.
+The application will be written in golang, which will allow us to compile the project into a single binary file with no external dependencies.  The graphical UI will be create with the `fyne` golang graphics library.
 
 ### Interface
 The interface to the application will be a graphical user interface created using the `fyne.io` Go gui library
@@ -273,34 +273,3 @@ func DisplayError(w *fyne.Window, err string) {...}
 - Go serial port communication `bugst/go-serial`
 - Go Native File Dialog `gen2brain/dlgs`
 - Go Filepath Expander `mitchellh/go-homedir`
-
-# Group Contributions Log - Week of Iteration 3
-(Will be updated before submission)
-
-### Eduardo 
-- Commits made to the repo: 1
-- Issues created: 0
-- Issues fixed: 1
-- Meetings skipped: 0
-- Wiki page edits: 4
-
-### Elizabeth
-- Commits made to the repo: 1
-- Issues created: 0
-- Issues fixed: 1
-- Meetings skipped: 0
-- Wiki page edits: 3
-
-### Connor
-- Commits made to the repo: 1
-- Issues created: 0
-- Issues fixed: 1
-- Meetings skipped: 0
-- Wiki page edits: 2
-
-### Robert
-- Commits made to the repo: 11
-- Issues created: 4
-- Issues fixed: 3
-- Meetings skipped: 0
-- Wiki page edits: 14

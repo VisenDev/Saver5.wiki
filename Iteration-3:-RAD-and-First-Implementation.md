@@ -264,10 +264,10 @@ func DisplayError(w *fyne.Window, err string) {...}
 - Variables should be `snake_case`
 
 ### Libraries Used
-Go GUI `fyne-io/fyne`
-Go serial port communication `bugst/go-serial`
-Go Native File Dialog `gen2brain/dlgs`
-Go Filepath Expander `mitchellh/go-homedir`
+- Go GUI `fyne-io/fyne`
+- Go serial port communication `bugst/go-serial`
+- Go Native File Dialog `gen2brain/dlgs`
+- Go Filepath Expander `mitchellh/go-homedir`
 
 # Group Contributions Log - Week of Iteration 3
 (Will be updated before submission)

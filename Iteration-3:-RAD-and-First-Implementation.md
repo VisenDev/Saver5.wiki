@@ -165,7 +165,12 @@ Upload:<br/>
 Download:<br/>
 ![Download Sequence Diagram drawio](https://github.com/VisenDev/Saver4/assets/48253336/b9bc9630-fbb9-4430-95a8-39ef75767126)
 
-### User interface (navigational paths and screen mock-ups)
+### User Interface
+<img width="899" alt="Screenshot 2023-10-16 at 9 44 31 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/03de4e82-3a54-419f-a8e8-7399d7976c18">
+<img width="900" alt="Screenshot 2023-10-16 at 9 44 22 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/3297f580-6a7c-4ae5-aa87-18bc33388e70">
+<img width="903" alt="Screenshot 2023-10-16 at 9 44 16 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/9e63e8e1-af73-4780-b8ee-ab1baf201a4a">
+<img width="910" alt="Screenshot 2023-10-16 at 9 44 11 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/b52d0c5b-b776-425b-ae8a-7f26fcbb4367">
+
 
 # Glossary
 

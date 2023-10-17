@@ -36,7 +36,6 @@ Create a system to replace the old Saver3 program. The new program must be simpl
 * American Campro Corporation - A sister company to Kager Industries responsible for the development of the previous versions of this program (Saver3, etc)
 
 ### References
-(TODO)
 "Numerical control" Wikipedia, https://en.wikipedia.org/wiki/Numerical_control
 
 "RS-232" Wikipedia, https://en.wikipedia.org/wiki/RS-232
@@ -103,7 +102,6 @@ The system should be able to interact with a shared storage location (shared fol
 
 
 # Non functional requirements
-(Elizabeth)
 
 ### Usability
 The application is designed to be used by anyone operating a CNC machine. The interface is simple so little to no technical background is required. This will also help ease in the adoption of this program as opposed to older alternatives. 
@@ -137,7 +135,6 @@ The application is distributed as a single executable file.
 The codebase of the application is open source. Further collaboration with the Company will help us determine which exact license we should apply. 
 
 # System models
-(Elizabeth)
 
 ### Scenarios
 Upload to CNC:
@@ -294,7 +291,7 @@ func DisplayError(w *fyne.Window, err string) {...}
 - Issues created: 0
 - Issues fixed: 1
 - Meetings skipped: 0
-- Wiki page edits: 2
+- Wiki page edits: 3
 
 ### Connor
 - Commits made to the repo: 1

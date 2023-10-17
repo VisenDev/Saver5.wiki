@@ -45,7 +45,7 @@ Create a system to replace the old Saver3 program. The new program must be simpl
 - Kager Industries - http://kagerindustries.com/
 
 ### Overview
-(TODO)
+The application is to be used to transfer files between a shared drive and a CNC machine via serial ports. The application allows files from a shared drive to be uploaded to a CNC machine through serial ports configured in the application. The application also takes GCODE from the CNC machine and downloads it as a file to be put in the shared drive. 
 
 # Current system
 The current system was written by Russell Burnett, the lead programmer of *American Campro Corporation* and last updated in 2003. It only runs on Window's XP, and the source code had been thought lost for years after a computer failure, only being rediscovered on an old hard drive very recently. 

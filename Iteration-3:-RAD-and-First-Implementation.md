@@ -264,7 +264,10 @@ func DisplayError(w *fyne.Window, err string) {...}
 - Variables should be `snake_case`
 
 ### Libraries Used
-(Robert - TODO)
+Go GUI `fyne-io/fyne`
+Go serial port communication `bugst/go-serial`
+Go Native File Dialog `gen2brain/dlgs`
+Go Filepath Expander `mitchellh/go-homedir`
 
 # Group Contributions Log - Week of Iteration 3
 (Will be updated before submission)
@@ -295,4 +298,4 @@ func DisplayError(w *fyne.Window, err string) {...}
 - Issues created: 4
 - Issues fixed: 3
 - Meetings skipped: 0
-- Wiki page edits: 12
+- Wiki page edits: 14

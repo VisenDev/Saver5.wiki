@@ -122,8 +122,7 @@ The reason the application should be fairly quick is that we are using a compile
 The application is designed to be plug and play with no outside resources accessed. Everything needed is downloaded. Additionally, great care will be taken to make sure that the application's code base is maintainable, so future support by third party engineers is possible and cost efficient.
 
 ### Implementation
-The finished application uses the Go’s compiler to create a single executable file. The file is downloaded onto a computer and ran when needed. 
-[TODO: improve this section. More about how we are planning on implementing these things] 
+The finished application uses the Go’s compiler by packaging to create a single executable file. The file is downloaded onto a computer and runs when needed. And when ran uses the Fyne Library for its user interface.
 
 ### Interface
 The interface to the application will be a graphical user interface created using the `fyne.io` Go gui library
@@ -147,7 +146,6 @@ A user wants to download a file from a CNC machine. The user logs into a compute
 
 
 ### Use case model 
-**(THIS IS THE USE CASE DIAGRAM FROM ITERATION 2 IMPROVE AS NEEDED)**
 ![XML Use Case drawio](https://github.com/VisenDev/Saver4/assets/48253336/ba62a471-7642-4c35-9ac9-abc240eea8c5)
 
 ### Object model

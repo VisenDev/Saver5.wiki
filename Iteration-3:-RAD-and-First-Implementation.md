@@ -37,6 +37,9 @@ Create a system to replace the old Saver3 program. The new program must be simpl
 
 ### References
 (TODO)
+"Numerical control" Wikipedia, https://en.wikipedia.org/wiki/Numerical_control
+"RS-232" Wikipedia, https://en.wikipedia.org/wiki/RS-232
+GoLang, https://go.dev/
 
 ### Overview
 (TODO)

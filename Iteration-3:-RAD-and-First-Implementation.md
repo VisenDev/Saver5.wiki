@@ -36,11 +36,13 @@ Create a system to replace the old Saver3 program. The new program must be simpl
 * American Campro Corporation - A sister company to Kager Industries responsible for the development of the previous versions of this program (Saver3, etc)
 
 ### References
-"Numerical control" Wikipedia, https://en.wikipedia.org/wiki/Numerical_control
+- Computer Numerical Control - Wikipedia, https://en.wikipedia.org/wiki/Numerical_control
 
-"RS-232" Wikipedia, https://en.wikipedia.org/wiki/RS-232
+- RS-232 - Wikipedia, https://en.wikipedia.org/wiki/RS-232
 
-GoLang, https://go.dev/
+- Go Docs - https://go.dev/
+
+- Kager Industries - http://kagerindustries.com/
 
 ### Overview
 (TODO)
@@ -151,8 +153,8 @@ A user wants to download a file from a CNC machine. The user logs into a compute
 ![XML Use Case drawio](https://github.com/VisenDev/Saver4/assets/48253336/ba62a471-7642-4c35-9ac9-abc240eea8c5)
 
 ### Object model
-(TODO)
-(NOTE: THIS MUST BE IN SYNC WITH CURRENT IMPLEMENTATION DETAILS AND PLANS)
+![Iteration3-Class drawio](https://github.com/VisenDev/Saver5/assets/48253336/69388641-b6da-45c1-b9de-5a0125f19b9a)
+
 
 ### Dynamic model
 Upload:<br/>

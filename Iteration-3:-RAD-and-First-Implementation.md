@@ -9,12 +9,10 @@
    * Connor Bumann
 
 ### Purpose of the system
-The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our customer, Citizen Cincoms. 
-**(Look over this)**
+The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our client, Kager Industries. 
 
 ### Scope of the system
 The system's scope encompasses a cross-platform application for macOS and Windows with an intuitive interface, devoid of external dependencies for easy installation. It should configure serial ports, include CNC machine presets, and focus on code simplicity and maintainability. The application will manage text encodings, file selection, and GCODE versions, offering interfaces for RS232 serial port<sup>2</sup> communication. 
-**(Look over this)**
 
 ### Objectives and success criteria of the project
 Create a system to replace the old Saver3 program. The new program must be simple, functional, and cross platform. It should also be very easy to install on new systems with minimal setup. 
@@ -45,7 +43,7 @@ Create a system to replace the old Saver3 program. The new program must be simpl
 - Kager Industries - http://kagerindustries.com/
 
 ### Overview
-The application is to be used to transfer files between a shared drive and a CNC machine via serial ports. The application allows files from a shared drive to be uploaded to a CNC machine through serial ports configured in the application. The application can also take GCODE from the CNC machine and download it as a file to be put in the shared drive. 
+The application is to be used to transfer files between a shared drive and a CNC machine via serial ports. The application allows files from a shared drive to be uploaded to a CNC machine through serial ports configured in the application. The application can also take GCODE from the CNC machine and download it as a file to be put in the shared drive. The application will be written in golang and have a graphical user interface
 
 # Current system
 The current system was written by Russell Burnett, the lead programmer of *American Campro Corporation* and last updated in 2003. It only runs on Window's XP, and the source code had been thought lost for years after a computer failure, only being rediscovered on an old hard drive very recently. 

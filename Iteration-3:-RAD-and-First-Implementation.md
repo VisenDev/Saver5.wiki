@@ -146,19 +146,22 @@ A user wants to download a file from a CNC machine. The user logs into a compute
 
 
 ### Use case model 
-![XML Use Case drawio](https://github.com/VisenDev/Saver4/assets/48253336/ba62a471-7642-4c35-9ac9-abc240eea8c5)
+![UseCaseV3 drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/8ee82262-89d2-4a8f-93dc-d22e0963f9f6)
+
 
 ### Object model
-![Iteration3-Class drawio](https://github.com/VisenDev/Saver5/assets/48253336/69388641-b6da-45c1-b9de-5a0125f19b9a)
+![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
 
 
 ### Dynamic model
-Upload:<br/>
-![Upload Sequence Diagram](https://github.com/VisenDev/Saver4/assets/48253336/ad64043f-e1fa-41e3-906c-f1ecb7a7669a)
+Upload:
 
+<img width="946" alt="Screenshot 2023-10-20 at 10 56 09 AM" src="https://github.com/VisenDev/Saver5/assets/48253336/3b77d7cc-31d6-4267-868d-5126e6c24773">
 
-Download:<br/>
-![Download Sequence Diagram drawio](https://github.com/VisenDev/Saver4/assets/48253336/b9bc9630-fbb9-4430-95a8-39ef75767126)
+Download:
+
+<img width="1018" alt="Screenshot 2023-10-20 at 10 56 24 AM" src="https://github.com/VisenDev/Saver5/assets/48253336/4cf93259-45de-47a7-9780-a21af0d6bc80">
+
 
 ### User Interface
 <img width="899" alt="Screenshot 2023-10-16 at 9 44 31 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/03de4e82-3a54-419f-a8e8-7399d7976c18">

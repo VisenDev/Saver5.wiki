@@ -146,7 +146,8 @@ A user wants to download a file from a CNC machine. The user logs into a compute
 
 
 ### Use case model 
-![UseCaseV3 drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/8ee82262-89d2-4a8f-93dc-d22e0963f9f6)
+
+![UseCaseV4 drawio](https://github.com/VisenDev/Saver5/assets/48253336/017adc65-4273-4601-acbd-af377834d898)
 
 
 ### Object model

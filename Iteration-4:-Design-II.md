@@ -23,7 +23,7 @@ _Explain the existing system (if you do not have, skip)._
 ## Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 ## Glossary
-Appendix. Project Plan
+## Appendix. Project Plan
 
 Project tasks (product backlog) and time needed to implement with a deadline.
-Reference.
+## _Reference._

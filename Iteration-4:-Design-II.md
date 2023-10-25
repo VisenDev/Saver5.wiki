@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 ## Purpose of the system
 ## Design goals
 ## Definitions, acronyms, and abbreviations

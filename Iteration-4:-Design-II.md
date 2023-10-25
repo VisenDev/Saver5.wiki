@@ -22,7 +22,7 @@ _Explain the existing system (if you do not have, skip)._
  List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 ### Subsystem services
 UML Class Diagram for each subsystem in 3.ii
-Glossary
+### Glossary
 Appendix. Project Plan
 
 Project tasks (product backlog) and time needed to implement with a deadline.

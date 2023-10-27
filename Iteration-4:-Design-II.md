@@ -68,7 +68,7 @@ _Explain the existing system (if you do not have, skip)._
 The controller data structure serves as a crucial component in managing the interactions between the model (data) and the view (user interface) within the MVC architecture. It plays a pivotal role in ensuring the seamless flow of information and the effective execution of backend functionalities.
 
 #1.1 Issues
-*1.1.1 Fix Error: FileNotReady when attempting to upload a file on the CNC (Backend) (Bug)
+1.1.1 Fix Error: FileNotReady when attempting to upload a file on the CNC (Backend) (Bug)
 *Description: Users are encountering a "FileNotReady" error during attempts to upload a file on the CNC backend.
 
 #1.2 Enhancements

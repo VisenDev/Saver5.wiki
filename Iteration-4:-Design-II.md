@@ -1,5 +1,7 @@
 # Introduction
 ### Purpose of the system
+The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines1. In order to increase efficiency for a critical processes for our client, Kager Industries.
+(Connor: Will add more to this later tonight)
 ### Design goals
 ### Definitions, acronyms, and abbreviations
 * GCODE - A language structured as a list of procedural commands that is used to control a CNC machine.

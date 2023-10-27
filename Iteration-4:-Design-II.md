@@ -43,7 +43,12 @@ _Explain the existing system (if you do not have, skip)._
 
 ### Subsystem decomposition
 
+![UMLPackage drawio](https://github.com/VisenDev/Saver5/assets/48253336/1e286e6c-ee7a-4255-b799-778e536e55eb)
+
 ### Hardware/software mapping
+
+![UMLDeploy drawio](https://github.com/VisenDev/Saver5/assets/48253336/9b87582e-f4ca-4e3e-9e9a-88f45c26b28f)
+
 
 ### Persistent data management
 
@@ -54,6 +59,8 @@ _Explain the existing system (if you do not have, skip)._
 ### Boundary conditions
 
 ## Subsystem services
+
+![UseCaseV3 drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/c8c30adb-794a-4bff-8165-c98dd3b0e2ef)
 
 ## Glossary
 1. Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]

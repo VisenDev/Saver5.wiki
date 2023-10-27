@@ -62,4 +62,36 @@ _Explain the existing system (if you do not have, skip)._
 
 3. RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol.[[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)] Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins
 
-## Appendix. Project Plan
+## Appendix
+
+#1. Controller Data Structure
+The controller data structure serves as a crucial component in managing the interactions between the model (data) and the view (user interface) within the MVC architecture. It plays a pivotal role in ensuring the seamless flow of information and the effective execution of backend functionalities.
+
+#1.1 Issues
+*1.1.1 Fix Error: FileNotReady when attempting to upload a file on the CNC (Backend) (Bug)
+*Description: Users are encountering a "FileNotReady" error during attempts to upload a file on the CNC backend.
+
+#1.2 Enhancements
+1.2.1 Proposal: Add Advanced Debug Menu
+*Description: Proposes the addition of an advanced debug menu to enhance debugging capabilities within the application.
+
+1.2.2 Create Progress Bar showing Progress of GCODE upload
+Description: Proposes the creation of a progress bar to visually represent the progress of GCODE uploads, enhancing user feedback.
+
+1.2.3 UI Overhaul
+*Description: Proposes a comprehensive overhaul of the user interface (UI) to improve the overall user experience and visual aesthetics.
+
+1.2.4 Upload backend should warn the user if the input document contains invalid characters
+*Description: Proposes the implementation of a warning system to alert users when the input document contains invalid characters.
+
+1.2.5 Add functionality that converts Unix text encoding to MSDOS
+*Description: Proposes the addition of functionality to convert Unix text encoding to MSDOS, enhancing compatibility.
+
+1.2.6 Create a system to auto-select the most recently used serial port
+*Description: Proposes the implementation of a system to automatically select the most recently used serial port, streamlining user interactions.
+
+1.2.7 Add advanced options in Configuration Menu
+*Description: Proposes the addition of advanced options within the Configuration Menu to provide users with more control over settings.
+
+1.2.8 Write Backend for GCode Download
+*Description: Proposes the development of a backend system to facilitate GCode downloads, enhancing the overall functionality of the application.

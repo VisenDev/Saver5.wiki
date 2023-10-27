@@ -2,7 +2,12 @@
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines1. In order to increase efficiency for a critical processes for our client, Kager Industries.
 (Connor: Will add more to this later tonight)
+
 ### Design goals
+* Can take GCODE from the CNC machine and download it as a file to the shared drive
+* Can upload files to the CNC machine through the RS-232 serial ports
+*(todo)
+
 ### Definitions, acronyms, and abbreviations
 * GCODE - A language structured as a list of procedural commands that is used to control a CNC machine.
 
@@ -55,6 +60,6 @@ _Explain the existing system (if you do not have, skip)._
 
 2. GCODE is the language which is used to program a cnc machine. It can most easily be compared to an assembly language, except rather than the instructions moving data to and from registers, the instructions move the axes and tools in order to machine parts. 
 
-3. RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol.[[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)] Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins (Do we need this?)
+3. RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol.[[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)] Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins
 
 ## Appendix. Project Plan

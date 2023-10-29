@@ -97,7 +97,7 @@ The following machines were supported:
 
 ### Access control and security (Robert)
 
-### Global software control (Robert)
+### Global software control (Connor)
 
 ### Boundary conditions (Connor)
 

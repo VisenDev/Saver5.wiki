@@ -108,7 +108,7 @@ Primarily, access control of the software will be managed simply by having login
 ### Boundary conditions (Connor)
 * Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the GUI and show four options Download, Upload, Debugging and help. 
 
-* Shutdown Condition - To shutdown the application the client should prompt the user if they had a download  or upload going to either close it or wait for it to finish, the user would then be able to close the application after making the decision. 
+* Shutdown Condition - To shutdown the application should prompt the client if they had a download or upload going to either close it or wait for it to finish, the user would then be able to close the application after making the decision.
 
 * Error Behavior - Whenever an error occurs the user will be notified with a popup that will tell the user the error. Additionally the user can go to the debugging menu and find issues related to the serial port.
 

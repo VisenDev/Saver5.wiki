@@ -76,26 +76,26 @@ The following machines were supported:
 
 ## Proposed software architecture
 
-### Overview
+### Overview (Eduardo)
 
-### Subsystem decomposition
+### Subsystem decomposition (Elizabeth)
 
 ![UMLPackage drawio](https://github.com/VisenDev/Saver5/assets/48253336/1e286e6c-ee7a-4255-b799-778e536e55eb)
 
-### Hardware/software mapping
+### Hardware/software mapping (Elizabeth)
 
 ![UMLDeploy drawio](https://github.com/VisenDev/Saver5/assets/48253336/9b87582e-f4ca-4e3e-9e9a-88f45c26b28f)
 
 
-### Persistent data management
+### Persistent data management (Robert)
 
-### Access control and security
+### Access control and security (Robert)
 
-### Global software control
+### Global software control (Robert)
 
-### Boundary conditions
+### Boundary conditions (Connor)
 
-## Subsystem services
+## Subsystem services (Robert)
 
 ![UseCaseV3 drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/c8c30adb-794a-4bff-8165-c98dd3b0e2ef)
 

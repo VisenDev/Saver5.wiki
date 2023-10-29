@@ -95,7 +95,13 @@ The following machines were supported:
 
 ### Persistent data management (Robert)
 
+There will be two main types of persistent data for this application: user configuration settings, and the saved GCODE files. GCODE files will be saved in the shared folder. User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner.
+
+TODO: add graph
+
 ### Access control and security (Robert)
+
+Primarily, access control of the software will be managed simply by having login credentials to the device the computer is running on. Since this application is primarily a utility application, there's not really any harm a malicious actor could cause that they would have been unable to cause once they were already logged onto the device
 
 ### Global software control (Connor)
 

@@ -78,11 +78,17 @@ The following machines were supported:
 
 ### Overview (Eduardo)
 
+- UI?
+
 ### Subsystem decomposition (Elizabeth)
+
+- add paragraph describing here
 
 ![UMLPackage drawio](https://github.com/VisenDev/Saver5/assets/48253336/1e286e6c-ee7a-4255-b799-778e536e55eb)
 
 ### Hardware/software mapping (Elizabeth)
+
+- add paragraph describing here
 
 ![UMLDeploy drawio](https://github.com/VisenDev/Saver5/assets/48253336/9b87582e-f4ca-4e3e-9e9a-88f45c26b28f)
 

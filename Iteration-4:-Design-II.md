@@ -153,12 +153,16 @@ The controller data structure serves as a crucial component in managing the inte
 
 1.2.5 Add functionality that converts Unix text encoding to MSDOS
 * Description: Proposes the addition of functionality to convert Unix text encoding to MSDOS, enhancing compatibility.
+* Deadline: 0.3.0
 
 1.2.6 Create a system to auto-select the most recently used serial port
 * Description: Proposes the implementation of a system to automatically select the most recently used serial port, streamlining user interactions.
+* Deadline: 0.3.0
 
 1.2.7 Add advanced options in Configuration Menu
 * Description: Proposes the addition of advanced options within the Configuration Menu to provide users with more control over settings.
+* Deadline: 0.3.0
 
 1.2.8 Write Backend for GCode Download
 * Description: Proposes the development of a backend system to facilitate GCode downloads, enhancing the overall functionality of the application.
+* Deadline: 0.3.0

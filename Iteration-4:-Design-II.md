@@ -4,9 +4,10 @@ The purpose of the system we are creating in this project is make an application
 (From Iteration 3)
 
 ### Design goals
+The application should have these design goals in mind.
 * Can take GCODE from the CNC machine and download it as a file to the shared drive
-* Can upload files to the CNC machine through the RS-232 serial ports
-* Can configure the RS-232 serial ports.
+* Upload files to the CNC machine through the RS-232 serial ports
+* Configure the RS-232 serial ports.
 * Can use a debugging menu to find issues with serial ports.
 
 ### Definitions, acronyms, and abbreviations

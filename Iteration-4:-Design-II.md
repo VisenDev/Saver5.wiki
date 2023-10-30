@@ -93,15 +93,21 @@ The following machines were supported:
 ![UMLDeploy drawio](https://github.com/VisenDev/Saver5/assets/48253336/9b87582e-f4ca-4e3e-9e9a-88f45c26b28f)
 
 
-### Persistent data management (Robert)
+### Persistent data management
 
-There will be two main types of persistent data for this application: user configuration settings, and the saved GCODE files. GCODE files will be saved in the shared folder. User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner.
+There will be two main types of persistent data for this application: user configuration settings, and the saved GCODE files. GCODE files will be saved in the shared folder. A Windows networked folder, also known as a shared folder, is a folder that has been set up to be accessed over a network. This setup allows multiple users on the same network to access, modify, and share files within the folder. It's a way of providing centralized storage for files that need to be accessed by different users or device. Our application should also either provide instructions or a script for setting up the required networked folder for GCODE saving.
 
-TODO: add graph
+We chose this method of data management for several reasons. First, it is simple. The simplest solution is often the best. We believed that it would be better for us to spend time implementing the critical parts of our application, rather than needlessly fixing a problem that has already been solved. This approach will also be a lot safer and less buggy than any potential alternative bespoke method of accoplishing this.
 
-### Access control and security (Robert)
+User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner. Most likely, the saving of user preferences will be implemented using the built in [fyne api](https://developer.fyne.io/explore/preferences).
 
-Primarily, access control of the software will be managed simply by having login credentials to the device the computer is running on. Since this application is primarily a utility application, there's not really any harm a malicious actor could cause that they would have been unable to cause once they were already logged onto the device
+### Access control and security
+
+Primarily, access control of the software will be managed simply by having login credentials to the device the computer is running on. Since this application is primarily a utility application, there's not really any harm a malicious actor could cause that they would have been unable to cause once they were already logged onto the device.
+
+To reinforce the security, we advise the client to adopt the principle of least privilege (PoLP), which ensures that each user is given only the specific privileges required for their role and no more. This approach will limit the potential damage a malicious actor can cause if they gain unauthorized access to the system. Thus only employees who need to have access to the device will be given login credentials.
+
+This will help minimize any potential security risk involved with this application. 
 
 ### Global software control (Connor)
 

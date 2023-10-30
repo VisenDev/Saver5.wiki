@@ -110,7 +110,7 @@ To reinforce the security, we advise the client to adopt the principle of least 
 This will help minimize any potential security risk involved with this application. 
 
 ### Global software control
-Requests for the client will come from the designated GUI for each type of request (Download, Upload, Configure).
+The system is created by having multiple components that are put into A GUI. Requests for the client will come from the designated GUI component for each type of request (Download, Upload, Configure, etc). For example if the user is on the Download menu and clicks on the Upload menu the GUI will be updated accordingly and synced.
 
 ### Boundary conditions
 * Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the GUI and show four options Download, Upload, Debugging and help. 

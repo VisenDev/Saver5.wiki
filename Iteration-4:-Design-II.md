@@ -110,6 +110,7 @@ To reinforce the security, we advise the client to adopt the principle of least 
 This will help minimize any potential security risk involved with this application. 
 
 ### Global software control (Connor)
+Requests for the client will come from the designated GUI for each type of request (Download, Upload, Configure).
 
 ### Boundary conditions
 * Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the GUI and show four options Download, Upload, Debugging and help. 

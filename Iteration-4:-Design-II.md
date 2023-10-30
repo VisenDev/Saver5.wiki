@@ -81,7 +81,7 @@ The following machines were supported:
 ### Overview
 The proposed system architecture entails a user-friendly interface, facilitated by the fyne API, enabling users to upload and download GCODE files via serial port communication. GCODE files will be stored in a shared Windows networked folder, with a provided setup script for configuration. User preferences will be cross-platform compatible and stored in a configuration file. Access control involves login credentials, following the Principle of Least Privilege (PoLP) for enhanced security. The system prioritizes simplicity, relying on established practices for data management, and incorporates error handling, logging, and secure network communication. The design allows for modularity and upgradability, ensuring a scalable and robust utility application.
 
-### Subsystem decomposition (Elizabeth)
+### Subsystem decomposition
 
 ![Package Diagram](https://github.com/VisenDev/Saver5/assets/145306613/73c1ffd2-6973-4c6e-ab1c-9150ed23c8d7)
 
@@ -109,7 +109,7 @@ To reinforce the security, we advise the client to adopt the principle of least 
 
 This will help minimize any potential security risk involved with this application. 
 
-### Global software control (Connor)
+### Global software control
 Requests for the client will come from the designated GUI for each type of request (Download, Upload, Configure).
 
 ### Boundary conditions

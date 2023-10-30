@@ -96,6 +96,9 @@ We chose this method of data management for several reasons. First, it is simple
 
 User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner. Most likely, the saving of user preferences will be implemented using the built in [fyne api](https://developer.fyne.io/explore/preferences).
 
+![PersistantData drawio](https://github.com/VisenDev/Saver5/assets/48253336/40bc020a-7233-4079-a836-a6d581b598cc)
+
+
 ### Access control and security
 
 Primarily, access control of the software will be managed simply by having login credentials to the device the computer is running on. Since this application is primarily a utility application, there's not really any harm a malicious actor could cause that they would have been unable to cause once they were already logged onto the device.
@@ -115,7 +118,9 @@ This will help minimize any potential security risk involved with this applicati
 
 ## Subsystem services (Robert)
 
-![UseCaseV3 drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/c8c30adb-794a-4bff-8165-c98dd3b0e2ef)
+This diagram shows all the subsystems in the application and what their objects look like.
+
+![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
 
 ## Appendix
 1) Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]

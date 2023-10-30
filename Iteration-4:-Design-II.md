@@ -110,10 +110,10 @@ To reinforce the security, we advise the client to adopt the principle of least 
 This will help minimize any potential security risk involved with this application. 
 
 ### Global software control
-The system is created by having multiple components that are put into A GUI. Requests for the client will come from the designated GUI component for each type of request (Download, Upload, Configure, etc). For example if the user is on the Download menu and clicks on the Upload menu the GUI will be updated accordingly and synced.
+The system is created by having multiple components that are put into the user interface. Requests for the client will come from the designated user interface component for each type of request (Download, Upload, Configure, etc). For example if the user is on the Download menu and clicks on the Upload menu the user interface will be updated accordingly and synced.
 
 ### Boundary conditions
-* Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the GUI and show four options Download, Upload, Debugging and help. 
+* Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the user interface and show four options Download, Upload, Debugging and help. 
 
 * Shutdown Condition - To shutdown the application should prompt the client if they had a download or upload going to either close it or wait for it to finish, the user would then be able to close the application after making the decision.
 

@@ -6,7 +6,8 @@ The purpose of the system we are creating in this project is make an application
 ### Design goals
 * Can take GCODE from the CNC machine and download it as a file to the shared drive
 * Can upload files to the CNC machine through the RS-232 serial ports
-*(todo)
+* Can configure the RS-232 serial ports.
+* Can use a debugging menu to find issues with serial ports.
 
 ### Definitions, acronyms, and abbreviations
 * GCODE - A language structured as a list of procedural commands that is used to control a CNC machine.
@@ -109,7 +110,7 @@ This will help minimize any potential security risk involved with this applicati
 
 ### Global software control (Connor)
 
-### Boundary conditions (Connor)
+### Boundary conditions
 * Startup Condition - The client will startup the application by launching on the appropriate device (most likely a tablet). The application will then load up the GUI and show four options Download, Upload, Debugging and help. 
 
 * Shutdown Condition - To shutdown the application should prompt the client if they had a download or upload going to either close it or wait for it to finish, the user would then be able to close the application after making the decision.

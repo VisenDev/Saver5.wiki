@@ -1,7 +1,6 @@
 # Introduction
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines1. In order to increase efficiency for a critical processes for our client, Kager Industries.
-(From Iteration 3)
 
 ### Design goals
 The application should have these design goals in mind.
@@ -94,7 +93,7 @@ The proposed system architecture entails a user-friendly interface, facilitated 
 
 There will be two main types of persistent data for this application: user configuration settings, and the saved GCODE files. GCODE files will be saved in the shared folder. A Windows networked folder, also known as a shared folder, is a folder that has been set up to be accessed over a network. This setup allows multiple users on the same network to access, modify, and share files within the folder. It's a way of providing centralized storage for files that need to be accessed by different users or device. Our application should also either provide instructions or a script for setting up the required networked folder for GCODE saving.
 
-We chose this method of data management for several reasons. First, it is simple. The simplest solution is often the best. We believed that it would be better for us to spend time implementing the critical parts of our application, rather than needlessly fixing a problem that has already been solved. This approach will also be a lot safer and less buggy than any potential alternative bespoke method of accoplishing this.
+We chose this method of data management for several reasons. First, it is simple. The simplest solution is often the best. We believed that it would be better for us to spend time implementing the critical parts of our application, rather than needlessly fixing a problem that has already been solved. This approach will also be a lot safer and less buggy than any potential alternative bespoke method of accomplishing this.
 
 User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner. Most likely, the saving of user preferences will be implemented using the built in [fyne api](https://developer.fyne.io/explore/preferences).
 
@@ -128,9 +127,9 @@ This diagram shows all the subsystems in the application and what their objects 
 ## Appendix
 1) Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]
 
-2) GCODE is the language which is used to program a cnc machine. It can most easily be compared to an assembly language, except rather than the instructions moving data to and from registers, the instructions move the axes and tools in order to machine parts. 
+2) GCODE is the language which is used to program a CNC machine. It can most easily be compared to an assembly language, except rather than the instructions moving data to and from registers, the instructions move the axes and tools in order to machine parts. 
 
-3) RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol.[[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)] Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins
+3) RS232 25 pin serial port is a standard interface for serial communication that enables the transmission and reception of data between various devices using a serial protocol. Typically only 9 out of the 25 pins were used for communication, so what is colloquially know as an RS232 connector is a port that only has 9 pins. [[Wikipedia Link](https://en.wikipedia.org/wiki/RS-232)]
 
 4) Controller Data Structure
 The controller data structure serves as a crucial component in managing the interactions between the model (data) and the view (user interface) within the MVC architecture. It plays a pivotal role in ensuring the seamless flow of information and the effective execution of backend functionalities.

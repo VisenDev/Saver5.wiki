@@ -133,6 +133,7 @@ The controller data structure serves as a crucial component in managing the inte
 ### 1.1 Issues
 1.1.1 Fix Error: FileNotReady when attempting to upload a file on the CNC (Backend) (Bug)
 * Description: Users are encountering a "FileNotReady" error during attempts to upload a file on the CNC backend.
+* Deadline: 0.3.0
 
 ### 1.2 Enhancements
 1.2.1 Proposal: Add Advanced Debug Menu
@@ -140,12 +141,15 @@ The controller data structure serves as a crucial component in managing the inte
 
 1.2.2 Create Progress Bar showing Progress of GCODE upload
 * Description: Proposes the creation of a progress bar to visually represent the progress of GCODE uploads, enhancing user feedback.
+* Deadline: 0.3.0
 
 1.2.3 UI Overhaul
 * Description: Proposes a comprehensive overhaul of the user interface (UI) to improve the overall user experience and visual aesthetics.
+* Deadline: 0.3.0
 
 1.2.4 Upload backend should warn the user if the input document contains invalid characters
 * Description: Proposes the implementation of a warning system to alert users when the input document contains invalid characters.
+* Deadline: 0.3.0
 
 1.2.5 Add functionality that converts Unix text encoding to MSDOS
 * Description: Proposes the addition of functionality to convert Unix text encoding to MSDOS, enhancing compatibility.

@@ -138,6 +138,7 @@ The controller data structure serves as a crucial component in managing the inte
 ### 1.2 Enhancements
 1.2.1 Proposal: Add Advanced Debug Menu
 * Description: Proposes the addition of an advanced debug menu to enhance debugging capabilities within the application.
+* Deadline: 0.3.0
 
 1.2.2 Create Progress Bar showing Progress of GCODE upload
 * Description: Proposes the creation of a progress bar to visually represent the progress of GCODE uploads, enhancing user feedback.

@@ -79,8 +79,6 @@ The following machines were supported:
 ### Overview
 The proposed system architecture entails a user-friendly interface, facilitated by the fyne API, enabling users to upload and download GCODE files via serial port communication. GCODE files will be stored in a shared Windows networked folder, with a provided setup script for configuration. User preferences will be cross-platform compatible and stored in a configuration file. Access control involves login credentials, following the Principle of Least Privilege (PoLP) for enhanced security. The system prioritizes simplicity, relying on established practices for data management, and incorporates error handling, logging, and secure network communication. The design allows for modularity and upgradability, ensuring a scalable and robust utility application.
 
-- UI?
-
 ### Subsystem decomposition (Elizabeth)
 
 - add paragraph describing here

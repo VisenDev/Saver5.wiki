@@ -93,12 +93,18 @@ Users can effortlessly browse directories on their PC, selecting specific files 
 Key non-functional requirements have been meticulously considered. Usability is prioritized, backed by a simple interface and an integrated help menu for troubleshooting. Reliability is ensured by minimizing IT troubleshooting and offering cross-platform compatibility. Performance is optimized through the use of Go, a compiled language, promising efficiency even on less powerful hardware.
 
 ## Functional requirements
-Users should be able to access and search through the directories of the PC.
-Users should be able to select specific files from the directory of the system (PC/CNC) to enact an action (upload/download)
-Users should be able to search through the g-code files stored in the CNC Machine
-Users should be able to select the option of downloading or uploading files from and to the CNC Machine.
-The system should be able to transfer files back and forth between the PC and the CNC Machine
-The system should be able to interact with a shared storage location (shared folder that multiple users can simultaneously access)
+- The application should allow for configuration of the serial port settings
+- The application should ship with configs for A20, B20, and B12 CNC machines
+- The application should recognize both Unix and MS DOS text encodings, and convert them as necessary (\r\n vs \n)
+- The application should be able to detect when a text file has mixed text encodings and be able to fix said issue
+- The application should provide a simple file picker and/or file drop system to select what data to transfer
+- The application should provide a system for dealing with multiple versions of the same GCODE (whether to overwrite or copy duplicate files)
+- The application should provide an interface for downloading code from the CNC via an rs232 serial port
+- The application should provide an interface for uploading code to the CNC via an rs232 serial port
+- The application should have functionality which explains different GCODE commands when looking at a GCODE file
+- The application should have some sort of basic text editing functionality
+- The application should either automatically install, or guide the user thru installing the necessary serial port drivers for the chosen platform
+- The application should warn the user if the input GCODE file has any obvious syntax errors
 
 
 # Non functional requirements
@@ -165,10 +171,22 @@ Download:
 
 
 ### User Interface
+**Explanation of the user interface:**
+In response to the comments requesting a main menu, here is an explanation of our current UI design.
+
+The GUI library we are using has a very easy way to create a list of modern and responsive application tabs. We believe that for the moment this will be the best way to allow users to swap between different parts of the application. Instead of having a main menu and different screens that can be accessed from that main menu, the application has a tab for each screen. The users can very easily click between the different screens which makes the need for a main menu redundant.
+
+This also simplifies the interface and makes the application easier to use, which is one of our design goals for this project. The tab menu is visible in the sidebar in our UI images.
+
+When the application starts up, the default open tab will be the help menu in order to aid any new users in the usage and troubleshooting of the application. (We may also decide to implement another "startup" menu on application open, or a popup accomplishing the same thing").
+
 <img width="899" alt="Screenshot 2023-10-16 at 9 44 31 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/03de4e82-3a54-419f-a8e8-7399d7976c18">
 <img width="900" alt="Screenshot 2023-10-16 at 9 44 22 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/3297f580-6a7c-4ae5-aa87-18bc33388e70">
 <img width="903" alt="Screenshot 2023-10-16 at 9 44 16 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/9e63e8e1-af73-4780-b8ee-ab1baf201a4a">
 <img width="910" alt="Screenshot 2023-10-16 at 9 44 11 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/b52d0c5b-b776-425b-ae8a-7f26fcbb4367">
+
+Error message popups
+<img width="227" alt="Screenshot 2023-11-01 at 9 51 49 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/2c44ac3c-8dc3-4858-be51-2602fae124e9">
 
 
 # Glossary

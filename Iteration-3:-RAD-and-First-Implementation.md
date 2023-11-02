@@ -180,12 +180,34 @@ This also simplifies the interface and makes the application easier to use, whic
 
 When the application starts up, the default open tab will be the help menu in order to aid any new users in the usage and troubleshooting of the application. (We may also decide to implement another "startup" menu on application open, or a popup accomplishing the same thing").
 
+<br/>
+
+Help Screen:
+
 <img width="899" alt="Screenshot 2023-10-16 at 9 44 31 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/03de4e82-3a54-419f-a8e8-7399d7976c18">
+
+<br/>
+
+Download Screen: 
+
 <img width="900" alt="Screenshot 2023-10-16 at 9 44 22 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/3297f580-6a7c-4ae5-aa87-18bc33388e70">
+
+<br/>
+
+Upload Screen:
+
 <img width="903" alt="Screenshot 2023-10-16 at 9 44 16 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/9e63e8e1-af73-4780-b8ee-ab1baf201a4a">
+
+<br/>
+
+Config Screen:
+
 <img width="910" alt="Screenshot 2023-10-16 at 9 44 11 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/b52d0c5b-b776-425b-ae8a-7f26fcbb4367">
 
-Error message popups
+<br/>
+
+Error message popup example:
+
 <img width="227" alt="Screenshot 2023-11-01 at 9 51 49 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/2c44ac3c-8dc3-4858-be51-2602fae124e9">
 
 

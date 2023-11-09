@@ -150,6 +150,24 @@ The system is created by having multiple components that are put into the user i
 
 ![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
 
+## Implementation
+
+As we are following [recommended Go project layout](https://github.com/golang-standards/project-layout) we won't have a `src` subfolder or other sub folders. Since most of our Subsystems will be mostly selfcontained in a single file, it will make things simpler and more straightforward to keep them all the projects base directory
+
+The current files and their contents are listed here. All were primarily written by Robert B
+
+- `main.go` holds the program startup code, as well as important data structures like `SerialConfig`
+- `upload.go` holds the ui for the upload menu
+- `config.go` holds the ui for the config menu
+- `download.go` holds the ui for the download menu
+- `help.go` holds the ui for the help menu
+- `model.go` holds the system mode and upload/download backend
+
+Planned files:
+- `controller.go`: Will implement the controller - Responsibility of Robert
+- `debug.go`: Implement some sort of debugging functionality for testing - Responsibility of Robert
+_ `driver.go`: Implement a system to help the user install serial port drivers on windows - Responsibility of Robert
+
 ## Appendix
 1) Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]
 
@@ -200,6 +218,3 @@ The controller data structure serves as a crucial component in managing the inte
 1.2.8 Write Backend for GCode Download
 * Description: Proposes the development of a backend system to facilitate GCode downloads, enhancing the overall functionality of the application.
 * Deadline: 0.3.0
-
-
-## IMPLEMENTATION (TODO) ROBERT

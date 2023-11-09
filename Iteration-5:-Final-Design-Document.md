@@ -1,6 +1,3 @@
-# TODO, make sure there are the same number of subsystems in all the design documents
-
-
 # Introduction
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines1. In order to increase efficiency for a critical processes for our client, Kager Industries.

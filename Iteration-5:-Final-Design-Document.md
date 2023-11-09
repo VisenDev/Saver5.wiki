@@ -156,15 +156,17 @@ As we are following [recommended Go project layout](https://github.com/golang-st
 
 The current files and their contents are listed here. All were primarily written by Robert B
 
-View Subsystem
+View Subsystem:
 - `main.go` holds the program startup code, as well as important data structures like `SerialConfig`
 - `upload.go` holds the ui for the upload menu
 - `config.go` holds the ui for the config menu
 - `download.go` holds the ui for the download menu
 - `help.go` holds the ui for the help menu
-Model Subsystem
+
+Model Subsystem:
 - `model.go` holds the system mode and upload/download backend
-Controller Subsystem
+
+Controller Subsystem:
 - future implementations
 
 Planned files:

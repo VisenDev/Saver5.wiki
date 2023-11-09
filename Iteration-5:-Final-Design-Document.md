@@ -94,11 +94,13 @@ The proposed system architecture entails a user-friendly interface, facilitated 
 
 ### Persistent data management
 
-There will be two main types of persistent data for this application: user configuration settings, and the saved GCODE files. GCODE files will be saved in the shared folder. A Windows networked folder, also known as a shared folder, is a folder that has been set up to be accessed over a network. This setup allows multiple users on the same network to access, modify, and share files within the folder. It's a way of providing centralized storage for files that need to be accessed by different users or device. Our application should also either provide instructions or a script for setting up the required networked folder for GCODE saving.
+Our application will manage data without an SQL database by using a shared folder for GCODE files and a configuration file for user settings.
 
-We chose this method of data management for several reasons. First, it is simple. The simplest solution is often the best. We believed that it would be better for us to spend time implementing the critical parts of our application, rather than needlessly fixing a problem that has already been solved. This approach will also be a lot safer and less buggy than any potential alternative bespoke method of accomplishing this.
+GCODE files will be stored in a Windows networked shared folder, accessible by multiple users on the same network to facilitate centralized file access and management. We will provide guidance or a script to help users set up this shared folder for storing GCODE files.
 
-User configuration settings will be saved to a configuration file stored in a cross-platform friendly manner. Most likely, the saving of user preferences will be implemented using the built in [fyne api](https://developer.fyne.io/explore/preferences).
+User settings will be saved in a configuration file, utilizing the [fyne api](https://developer.fyne.io/explore/preferences) for compatibility across different platforms.
+
+We chose a shared folder for its simplicity, allowing us to focus on developing the application's core features, ensuring stability and minimizing potential bugs compared to custom solutions.
 
 ![PersistantData drawio](https://github.com/VisenDev/Saver5/assets/48253336/40bc020a-7233-4079-a836-a6d581b598cc)
 

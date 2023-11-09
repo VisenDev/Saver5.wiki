@@ -85,11 +85,11 @@ The proposed system architecture entails a user-friendly interface, facilitated 
 
 ### Subsystem decomposition
 
-![Package Diagram](https://github.com/VisenDev/Saver5/assets/145306613/73c1ffd2-6973-4c6e-ab1c-9150ed23c8d7)
+![PackageDiagram](https://github.com/VisenDev/Saver5/assets/145306613/4e19a6c7-cebb-4051-b9f3-b3a9c4bb73a5)
 
 ### Hardware/software mapping (Elizabeth)
 
-![UMLDeploy](https://github.com/VisenDev/Saver5/assets/145306613/78b0ca96-211c-4187-b324-b712e8077ed3)
+![DeployDiagram](https://github.com/VisenDev/Saver5/assets/145306613/5407b8c4-22bf-48d3-b7fc-bc331b57be27)
 
 
 ### Persistent data management

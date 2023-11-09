@@ -102,7 +102,7 @@ User settings will be saved in a configuration file, utilizing the [fyne api](ht
 
 We chose a shared folder for its simplicity, allowing us to focus on developing the application's core features, ensuring stability and minimizing potential bugs compared to custom solutions.
 
-![PersistantData drawio](https://github.com/VisenDev/Saver5/assets/48253336/40bc020a-7233-4079-a836-a6d581b598cc)
+![PersistantData drawio (1)](https://github.com/VisenDev/Saver5/assets/48253336/20f24d80-c5be-4f65-9b2b-47711e536132)
 
 
 ### Access control and security

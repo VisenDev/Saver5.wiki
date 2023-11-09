@@ -166,7 +166,7 @@ The current files and their contents are listed here. All were primarily written
 Planned files:
 - `controller.go`: Will implement the controller - Responsibility of Robert
 - `debug.go`: Implement some sort of debugging functionality for testing - Responsibility of Robert
-_ `driver.go`: Implement a system to help the user install serial port drivers on windows - Responsibility of Robert
+- `driver.go`: Implement a system to help the user install serial port drivers on windows - Responsibility of Robert
 
 ## Appendix
 1) Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]

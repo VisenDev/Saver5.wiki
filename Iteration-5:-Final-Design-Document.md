@@ -125,13 +125,28 @@ The system is created by having multiple components that are put into the user i
 
 ## Subsystem services (Robert)
 
+### MODEL
+
 ![ModelClassDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/6c4aee1e-7c5c-474f-b813-733ee07e1f0f)
+
+ <br/>
+ <br/>
+
+### VIEW
 
 ![ViewDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/45f4baa2-8f7f-4bf1-8863-f60dcbb49bfd)
 
+ <br/>
+ <br/>
+
+### CONTROLLER
+
 ![ControllerDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/c4cb1e46-2705-4d87-a593-c3d7a670e398)
 
-Application Overall Class Diagram
+ <br/>
+ <br/>
+
+### OVERALL
 
 ![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
 

@@ -1,4 +1,12 @@
 # Introduction
+**Project Title:** Saver5 <br/>
+**Team Name:** The Motlmen <br/>
+**Members:**
+   * Robert Burnett
+   * Eduardo Palacios
+   * Elizabeth Salyards
+   * Connor Bumann
+
 ### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines1. In order to increase efficiency for a critical processes for our client, Kager Industries.
 
@@ -221,3 +229,6 @@ The controller data structure serves as a crucial component in managing the inte
 1.2.8 Write Backend for GCode Download
 * Description: Proposes the development of a backend system to facilitate GCode downloads, enhancing the overall functionality of the application.
 * Deadline: 0.3.0
+
+<img width="1679" alt="Screenshot 2023-11-12 at 5 55 14 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/34f63ec8-e589-4791-ac07-f25108b4b6d0">
+

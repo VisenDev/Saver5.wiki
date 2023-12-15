@@ -8,7 +8,7 @@
    * Elizabeth Salyards
    * Connor Bumann
 
-### Purpose of the syste
+### Purpose of the system
 The purpose of the system we are creating in this project is make an application to easily and reliably perform G-code I/O on CNC Machines<sup>1</sup>. In order to increase efficiency for a critical processes for our client, Kager Industries. 
 
 ### Scope of the system

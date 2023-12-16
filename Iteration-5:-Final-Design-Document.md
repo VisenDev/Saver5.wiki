@@ -90,11 +90,11 @@ The proposed system architecture entails a user-friendly interface, facilitated 
 
 ### Subsystem decomposition
 
-![PackageDiagram](https://github.com/VisenDev/Saver5/assets/145306613/4e19a6c7-cebb-4051-b9f3-b3a9c4bb73a5)
+![Subsystem](https://github.com/VisenDev/Saver5/assets/145306613/60c76b51-19ee-4e1c-b12b-420d331bc194)
 
 ### Hardware/software mapping (Elizabeth)
 
-![DeployDiagram](https://github.com/VisenDev/Saver5/assets/145306613/5407b8c4-22bf-48d3-b7fc-bc331b57be27)
+![Deploy](https://github.com/VisenDev/Saver5/assets/145306613/01696ec3-ed0f-4659-bfbc-916a923a03f3)
 
 
 ### Persistent data management
@@ -132,28 +132,22 @@ The system is created by having multiple components that are put into the user i
 
 ### MODEL
 
-![ModelClassDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/6c4aee1e-7c5c-474f-b813-733ee07e1f0f)
+![Model](https://github.com/VisenDev/Saver5/assets/145306613/352f525a-6f94-4402-a852-d3aaaa63c6fb)
 
  <br/>
  <br/>
 
 ### VIEW
 
-![ViewDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/45f4baa2-8f7f-4bf1-8863-f60dcbb49bfd)
+![View](https://github.com/VisenDev/Saver5/assets/145306613/c9cc2a27-021d-411f-9e5c-a86a2aeff24f)
 
  <br/>
  <br/>
 
-### CONTROLLER
-
-![ControllerDiagram drawio](https://github.com/VisenDev/Saver5/assets/48253336/c4cb1e46-2705-4d87-a593-c3d7a670e398)
-
- <br/>
- <br/>
 
 ### OVERALL
 
-![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
+![Services](https://github.com/VisenDev/Saver5/assets/145306613/38b7912f-3725-449f-b027-c8e7e6af8f10)
 
 ## Implementation
 

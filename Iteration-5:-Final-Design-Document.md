@@ -161,17 +161,17 @@ View Subsystem:
 - `config.go` holds the ui for the config menu
 - `download.go` holds the ui for the download menu
 - `help.go` holds the ui for the help menu
+- `about.go` holds the ui for the about menu
+- `home.go` holds the ui for the home menu
+- `errors.go` holds the ui for error message
 
 Model Subsystem:
 - `model.go` holds the system mode and upload/download backend
-
-Controller Subsystem:
-- future implementations
+- `encoding.go` holds function to fix text encoding from unis to msdos
 
 Planned files:
-- `controller.go`: Will implement the controller - Responsibility of Robert
-- `debug.go`: Implement some sort of debugging functionality for testing - Responsibility of Robert
-- `driver.go`: Implement a system to help the user install serial port drivers on windows - Responsibility of Robert
+- `gcodevalidator.go` holds validator for gcode
+
 
 ## Appendix
 1) Computer Numerical Control(CNC) Machine is the automated use of computers to control various tools, including drills, lathes, and 3D printers, transforming materials, into specific shapes without manual operator intervention. [[Wikipedia Link](https://en.wikipedia.org/wiki/Numerical_control)]

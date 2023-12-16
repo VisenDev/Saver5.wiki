@@ -182,27 +182,33 @@ When the application starts up, the default open tab will be the help menu in or
 
 <br/>
 
+Home Screen:
+
+<img width="805" alt="Home" src="https://github.com/VisenDev/Saver5/assets/145306613/10fb58e9-2408-4f63-ace6-dcdd18a5d77e">
+
+<br/>
+
 Help Screen:
 
-<img width="899" alt="Screenshot 2023-10-16 at 9 44 31 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/03de4e82-3a54-419f-a8e8-7399d7976c18">
+<img width="809" alt="Help" src="https://github.com/VisenDev/Saver5/assets/145306613/629b9c0c-a567-44ed-8427-e79e8db71668">
 
 <br/>
 
 Download Screen: 
 
-<img width="900" alt="Screenshot 2023-10-16 at 9 44 22 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/3297f580-6a7c-4ae5-aa87-18bc33388e70">
+<img width="804" alt="Download" src="https://github.com/VisenDev/Saver5/assets/145306613/f4a7f424-a62b-473a-93da-b419df6d3a42">
 
 <br/>
 
 Upload Screen:
 
-<img width="903" alt="Screenshot 2023-10-16 at 9 44 16 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/9e63e8e1-af73-4780-b8ee-ab1baf201a4a">
+<img width="799" alt="Upload" src="https://github.com/VisenDev/Saver5/assets/145306613/3675203c-ee91-4a50-b3ab-ad3de55fde09">
 
 <br/>
 
 Config Screen:
 
-<img width="910" alt="Screenshot 2023-10-16 at 9 44 11 PM" src="https://github.com/VisenDev/Saver5/assets/48253336/b52d0c5b-b776-425b-ae8a-7f26fcbb4367">
+<img width="807" alt="SPCon" src="https://github.com/VisenDev/Saver5/assets/145306613/fdb07cfc-07f6-49c9-8f8e-278a8fe541f7">
 
 <br/>
 

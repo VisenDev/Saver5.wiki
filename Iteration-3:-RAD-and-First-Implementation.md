@@ -157,8 +157,8 @@ A user wants to download a file from a CNC machine. The user logs into a compute
 
 
 ### Object model
-![ClassDiagramV2 drawio](https://github.com/VisenDev/Saver5/assets/48253336/51a354e4-bc38-4885-a2da-e2c4c24368db)
 
+![Services](https://github.com/VisenDev/Saver5/assets/145306613/3b8a049d-6348-4749-b6d2-fb2a4eb14781)
 
 ### Dynamic model
 Upload:
